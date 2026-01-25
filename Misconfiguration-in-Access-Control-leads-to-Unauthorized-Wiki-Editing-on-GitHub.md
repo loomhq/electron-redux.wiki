@@ -1,1 +1,0 @@
-Misconfiguration in Access Control leads to Unauthorized Wiki Editing on GitHub 
